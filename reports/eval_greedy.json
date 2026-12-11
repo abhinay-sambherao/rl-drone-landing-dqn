@@ -1,0 +1,13 @@
+/Users/abhinaysambherao/Library/Python/3.9/lib/python/site-packages/gymnasium/envs/registration.py:519: DeprecationWarning: [33mWARN: The environment LunarLander-v2 is out of date. You should consider upgrading to version `v3`.[0m
+  logger.deprecation(
+{
+  "env_id": "LunarLander-v3",
+  "episodes": 100,
+  "greedy_epsilon": 0.0,
+  "mean_reward": 174.47319964024982,
+  "std_reward": 139.43400458625462,
+  "min_reward": -434.64118071105804,
+  "max_reward": 297.83781827182605,
+  "success_rate": 0.58,
+  "mean_episode_length": 532.23
+}

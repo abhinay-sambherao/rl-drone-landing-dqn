@@ -1,0 +1,19 @@
+/Users/abhinaysambherao/Library/Python/3.9/lib/python/site-packages/gymnasium/envs/registration.py:519: DeprecationWarning: [33mWARN: The environment LunarLander-v2 is out of date. You should consider upgrading to version `v3`.[0m
+  logger.deprecation(
+Episode   50 | avg reward (50):  -147.99 | success:   0.0% | epsilon: 0.778 | buffer: 4840
+Episode  100 | avg reward (50):   -95.18 | success:   0.0% | epsilon: 0.606 | buffer: 10978
+Episode  150 | avg reward (50):   -33.40 | success:   0.0% | epsilon: 0.471 | buffer: 21218
+Episode  200 | avg reward (50):   -10.18 | success:   0.0% | epsilon: 0.367 | buffer: 42294
+Episode  250 | avg reward (50):    46.96 | success:   2.0% | epsilon: 0.286 | buffer: 65864
+Episode  300 | avg reward (50):    75.76 | success:   2.0% | epsilon: 0.222 | buffer: 96364
+Episode  350 | avg reward (50):    97.26 | success:  12.0% | epsilon: 0.173 | buffer: 100000
+Episode  400 | avg reward (50):    95.43 | success:  16.0% | epsilon: 0.135 | buffer: 100000
+Episode  450 | avg reward (50):   135.74 | success:  22.0% | epsilon: 0.105 | buffer: 100000
+Episode  500 | avg reward (50):   145.88 | success:  22.0% | epsilon: 0.082 | buffer: 100000
+Episode  550 | avg reward (50):   141.90 | success:  26.0% | epsilon: 0.063 | buffer: 100000
+Episode  600 | avg reward (50):   124.73 | success:  30.0% | epsilon: 0.049 | buffer: 100000
+
+Saved model to models/dqn_lunarlander.pt
+Saved metrics/plots to reports
+Final 50-episode avg reward: 124.73
+Final 50-episode success rate: 30.0%
